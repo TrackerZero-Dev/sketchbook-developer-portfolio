@@ -1,0 +1,112 @@
+{
+  "languageName": "اردو",
+  "shortCode": "UR",
+  "dir": "rtl",
+  "nav": {
+    "projects": "منصوبے",
+    "toolbox": "مہارتیں",
+    "journey": "تعلیمی سفر",
+    "contact": "رابطہ",
+    "menuOpen": "نیویگیشن مینو کھولیں",
+    "menuClose": "نیویگیشن مینو بند کریں",
+    "themeLabel": "کاغذ کا تھیم",
+    "languageLabel": "زبان",
+    "skipToContent": "اصل مواد پر جائیں"
+  },
+  "themes": {
+    "sketchbook": "اسکیچ بک",
+    "blueprint": "بلو پرنٹ",
+    "chalkboard": "تختہ سیاہ",
+    "dotgrid": "ڈاٹ گرڈ"
+  },
+  "hero": {
+    "availabilityStamp": "انٹرن شپ اور جونیئر ڈویلپر رولز کے لیے دستیاب",
+    "exploreProjects": "منصوبے دیکھیں",
+    "getInTouch": "رابطہ کریں",
+    "downloadResume": "ریزیومے PDF",
+    "marginNote": "میز کے حاشیے پر نوٹس — ایک ایک خاکے سے صاف ویب سسٹم کی تعمیر۔",
+    "doodleCaption": "شکل 01۔ وائر فریم اور API خاکہ"
+  },
+  "projects": {
+    "sectionTitle": "منتخب منصوبے",
+    "sectionSubtitle": "بی ایس آئی ٹی کورس ورک اور آزاد پراجیکٹس کے دوران تیار کردہ فل اسٹیک، فرنٹ اینڈ اور بیک اینڈ سسٹمز۔",
+    "marginNote": "سسٹم ڈایاگرام اور انجینئرنگ تفصیلات دیکھنے کے لیے کارڈ پر کلک کریں۔",
+    "filters": {
+      "all": "تمام",
+      "fullStack": "فل اسٹیک",
+      "frontend": "فرنٹ اینڈ",
+      "backendApi": "بیک اینڈ / API"
+    },
+    "featuredTag": "نمایاں",
+    "liveDemo": "لائیو ڈیمو",
+    "sourceCode": "گٹ ہب",
+    "viewCaseStudy": "کیس اسٹڈی",
+    "diagramLabel": "آرکیٹیکچر خاکہ",
+    "emptyState": "اس زمرے میں فی الحال کوئی منصوبہ موجود نہیں۔",
+    "modal": {
+      "closeLabel": "کیس اسٹڈی بند کریں",
+      "problemHeading": "انجینئرنگ چیلنج",
+      "solutionHeading": "آرکیٹیکچر اور حل",
+      "outcomeHeading": "حاصل شدہ نتیجہ",
+      "architectureHeading": "سسٹم فلو ڈایاگرام",
+      "stackHeading": "استعمال شدہ ٹیکنالوجیز"
+    }
+  },
+  "toolbox": {
+    "sectionTitle": "ڈویلپر ٹول باکس",
+    "sectionSubtitle": "عملی زبانیں، فریم ورکس اور کمپیوٹر سائنس کی بنیادیں جو میں ویب سافٹ ویئر بنانے کے لیے استعمال کرتا ہوں۔",
+    "marginNote": "جعلی فیصد بارز نہیں — صرف حقیقی منصوبوں میں آزمائے گئے ٹولز۔",
+    "categories": {
+      "frontend": "فرنٹ اینڈ",
+      "backend": "بیک اینڈ اور APIs",
+      "databases": "ڈیٹا بیسز",
+      "foundations": "ٹولز اور بنیادی علوم"
+    }
+  },
+  "journey": {
+    "sectionTitle": "تعلیمی اور عملی سفر",
+    "sectionSubtitle": "بی ایس آئی ٹی کی تعلیم کو ہیکاتھونز، فری لانس کام اور کیمپس سافٹ ویئر منصوبوں سے جوڑنا۔",
+    "marginNote": "پہلی HTML فائل سے مکمل ویب سسٹمز تک کا سفر۔",
+    "types": {
+      "education": "تعلیمی سنگ میل",
+      "experience": "تجربہ اور فری لانس",
+      "hackathon": "ہیکاتھون اور لیب"
+    }
+  },
+  "contact": {
+    "sectionTitle": "مہر شدہ پوسٹ کارڈ",
+    "sectionSubtitle": "کیا آپ کے پاس انٹرن شپ، جونیئر ڈویلپر موقع یا ویب منصوبہ ہے؟ پیغام بھیجیں۔",
+    "postcardHeader": "پوسٹ کارڈ پیغام",
+    "postcardStamp": "ہوائی ڈاک",
+    "copyEmail": "ای میل کاپی کریں",
+    "emailCopied": "ای میل کاپی ہو گئی",
+    "form": {
+      "nameLabel": "آپ کا نام",
+      "namePlaceholder": "عالیان احمد",
+      "emailLabel": "ای میل ایڈریس",
+      "emailPlaceholder": "name@company.com",
+      "subjectLabel": "موضوع",
+      "subjectPlaceholder": "انٹرن شپ / ویب ڈویلپر رول",
+      "messageLabel": "پیغام",
+      "messagePlaceholder": "اپنی ٹیم، موقع یا منصوبے کے بارے میں لکھیں...",
+      "submitButton": "پوسٹ کارڈ بھیجیں",
+      "sendingButton": "بھیجا جا رہا ہے...",
+      "errors": {
+        "nameRequired": "براہ کرم اپنا نام درج کریں (کم از کم 2 حروف)۔",
+        "emailInvalid": "براہ کرم درست ای میل ایڈریس درج کریں۔",
+        "messageTooShort": "براہ کرم پیغام میں کم از کم 12 حروف لکھیں۔"
+      },
+      "successToast": "پوسٹ کارڈ موصول ہو گیا! رابطہ کرنے کا شکریہ — جلد جواب دوں گا۔"
+    },
+    "socialHeading": "دیگر لنکس",
+    "socialLabels": {
+      "github": "گٹ ہب",
+      "linkedin": "لنکڈ ان",
+      "email": "براہ راست ای میل"
+    }
+  },
+  "footer": {
+    "craftedNote": "ماڈیولر اسکیچ بک پورٹ فولیو ٹیمپلیٹ",
+    "backToTop": "اوپر جائیں"
+  }
+}

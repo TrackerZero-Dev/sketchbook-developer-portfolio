@@ -1,0 +1,112 @@
+{
+  "languageName": "Español",
+  "shortCode": "ES",
+  "dir": "ltr",
+  "nav": {
+    "projects": "Proyectos",
+    "toolbox": "Herramientas",
+    "journey": "Trayectoria",
+    "contact": "Contacto",
+    "menuOpen": "Abrir menú de navegación",
+    "menuClose": "Cerrar menú de navegación",
+    "themeLabel": "Tema de papel",
+    "languageLabel": "Idioma",
+    "skipToContent": "Ir al contenido principal"
+  },
+  "themes": {
+    "sketchbook": "Cuaderno",
+    "blueprint": "Plano Azul",
+    "chalkboard": "Pizarra",
+    "dotgrid": "Puntos"
+  },
+  "hero": {
+    "availabilityStamp": "Disponible para Pasantías y Roles Junior",
+    "exploreProjects": "Ver Proyectos",
+    "getInTouch": "Contactar",
+    "downloadResume": "Currículum PDF",
+    "marginNote": "Notas de escritorio: diseñando sistemas web claros trazo a trazo.",
+    "doodleCaption": "Fig 01. Boceto nocturno de arquitectura y API"
+  },
+  "projects": {
+    "sectionTitle": "Proyectos Seleccionados",
+    "sectionSubtitle": "Aplicaciones full-stack, interfaces reactivas y APIs desarrolladas durante la carrera y sprints independientes.",
+    "marginNote": "Haz clic en cualquier tarjeta para ver el diagrama y las decisiones técnicas.",
+    "filters": {
+      "all": "Todos",
+      "fullStack": "Full-Stack",
+      "frontend": "Frontend",
+      "backendApi": "Backend / API"
+    },
+    "featuredTag": "Destacado",
+    "liveDemo": "Demo en Vivo",
+    "sourceCode": "GitHub",
+    "viewCaseStudy": "Caso de Estudio",
+    "diagramLabel": "Boceto de Arquitectura",
+    "emptyState": "Aún no hay proyectos en esta categoría.",
+    "modal": {
+      "closeLabel": "Cerrar caso de estudio",
+      "problemHeading": "Problema de Ingeniería",
+      "solutionHeading": "Arquitectura y Solución",
+      "outcomeHeading": "Resultado Medido",
+      "architectureHeading": "Diagrama de Flujo del Sistema",
+      "stackHeading": "Tecnologías Utilizadas"
+    }
+  },
+  "toolbox": {
+    "sectionTitle": "Caja de Herramientas",
+    "sectionSubtitle": "Lenguajes, frameworks y fundamentos de ciencias de la computación aplicados en proyectos reales.",
+    "marginNote": "Sin barras de porcentaje ficticias: solo herramientas probadas en producción.",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend y APIs",
+      "databases": "Bases de Datos",
+      "foundations": "Herramientas y Fundamentos"
+    }
+  },
+  "journey": {
+    "sectionTitle": "Trayectoria y Educación",
+    "sectionSubtitle": "Conectando la licenciatura en TI con hackatones, entregas freelance y proyectos universitarios.",
+    "marginNote": "Siguiendo el trazo de tinta desde el primer HTML hasta sistemas completos.",
+    "types": {
+      "education": "Hito Académico",
+      "experience": "Experiencia y Freelance",
+      "hackathon": "Hackatón y Laboratorio"
+    }
+  },
+  "contact": {
+    "sectionTitle": "Postal Sellada",
+    "sectionSubtitle": "¿Tienes una pasantía, puesto junior o proyecto web colaborativo? Deja una nota en el escritorio.",
+    "postcardHeader": "Consulta por Postal",
+    "postcardStamp": "CORREO AÉREO",
+    "copyEmail": "Copiar Correo",
+    "emailCopied": "Correo Copiado",
+    "form": {
+      "nameLabel": "Tu Nombre",
+      "namePlaceholder": "Alex Rivera",
+      "emailLabel": "Correo Electrónico",
+      "emailPlaceholder": "alex@empresa.com",
+      "subjectLabel": "Asunto",
+      "subjectPlaceholder": "Pasantía / Desarrollador Web",
+      "messageLabel": "Mensaje",
+      "messagePlaceholder": "Cuéntame sobre tu equipo, rol o idea...",
+      "submitButton": "Enviar Postal",
+      "sendingButton": "Enviando...",
+      "errors": {
+        "nameRequired": "Por favor escribe tu nombre (mínimo 2 caracteres).",
+        "emailInvalid": "Por favor ingresa un correo electrónico válido.",
+        "messageTooShort": "Escribe al menos 12 caracteres en tu mensaje."
+      },
+      "successToast": "¡Postal sellada y enviada! Gracias por escribir, responderé pronto."
+    },
+    "socialHeading": "En Otros Espacios",
+    "socialLabels": {
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "email": "Correo Directo"
+    }
+  },
+  "footer": {
+    "craftedNote": "Plantilla Modular de Portafolio Sketchbook",
+    "backToTop": "Volver arriba"
+  }
+}

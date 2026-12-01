@@ -1,0 +1,164 @@
+{
+  "languageName": "English",
+  "shortCode": "EN",
+  "dir": "ltr",
+  "nav": {
+    "projects": "Projects",
+    "toolbox": "Toolbox",
+    "journey": "Journey",
+    "contact": "Contact",
+    "menuOpen": "Open navigation menu",
+    "menuClose": "Close navigation menu",
+    "themeLabel": "Paper theme",
+    "toggleThemeLabel": "Switch between Sketchbook and Chalkboard",
+    "settingsLabel": "Settings",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to main content"
+  },
+  "themes": {
+    "sketchbook": "Sketchbook",
+    "blueprint": "Blueprint",
+    "chalkboard": "Chalkboard",
+    "dotgrid": "Dotgrid"
+  },
+  "settings": {
+    "title": "Sketchbook Settings",
+    "themesHeading": "Paper & Ink Themes",
+    "inkCursorHeading": "Ink Nib & Page Drawings",
+    "drawingsHeading": "Page Ink Drawings",
+    "clearDrawings": "Clear Ink Lines",
+    "noDrawingsNote": "Drag on blank space to sketch. Press and hold for 1s to absorb lines back into the nib.",
+    "inkRemaining": "Nib Ink Reserve",
+    "inkEmptyHint": "Ink empty — press and hold for 1s on the page to siphon lines back.",
+    "resetDefaults": "Reset defaults",
+    "features": {
+      "enableCustomCursor": {
+        "label": "Custom Ink Nib Cursor",
+        "description": "Pen nib pointer on desktop screens"
+      }
+    }
+  },
+  "hero": {
+    "availabilityStamp": "Open to Internships & Junior Dev Roles",
+    "exploreProjects": "Explore Projects",
+    "getInTouch": "Get in Touch",
+    "downloadResume": "Resume PDF",
+    "marginNote": "Notes from the desk — TypeScript tools, SVG widgets & retro browser games.",
+    "doodleCaption": "Fig 01. SVG pulse badges, CPM math & arcade loops"
+  },
+  "projects": {
+    "sectionTitle": "Selected Projects",
+    "sectionSubtitle": "Live web apps, companion calculators, SVG metric widgets, and TypeScript browser games shipped under TrackerZero-Dev.",
+    "marginNote": "Sticky notes from the desk — click any card to inspect its architecture sketch.",
+    "filters": {
+      "all": "All",
+      "fullStack": "Full-Stack",
+      "frontend": "Frontend",
+      "gamesCanvas": "Games & Canvas"
+    },
+    "featuredTag": "Featured",
+    "liveDemo": "Live Demo",
+    "sourceCode": "GitHub",
+    "viewCaseStudy": "Case Study",
+    "diagramLabel": "Architecture Sketch",
+    "toolsLabel": "tools",
+    "emptyState": "No projects match this filter yet.",
+    "modal": {
+      "closeLabel": "Close case study",
+      "problemHeading": "Engineering Problem",
+      "solutionHeading": "Architecture & Solution",
+      "outcomeHeading": "Measured Outcome",
+      "architectureHeading": "System Flow Diagram",
+      "stackHeading": "Technology Stack"
+    }
+  },
+  "toolbox": {
+    "sectionTitle": "Developer Toolbox",
+    "sectionSubtitle": "Core languages, UI frameworks, graphics primitives, and deployment tools I ship with.",
+    "marginNote": "Major stack tiles only — tested across live builds."
+  },
+  "journey": {
+    "sectionTitle": "Journey & Education",
+    "sectionSubtitle": "Connecting BS IT core coursework with shipped Vercel web apps, utility calculators, and TypeScript game builds.",
+    "marginNote": "Following the ink trail from BS IT labs to live Vercel deployments.",
+    "types": {
+      "education": "Degree Milestone",
+      "experience": "Shipped Projects",
+      "hackathon": "Engineering Focus"
+    }
+  },
+  "contact": {
+    "sectionTitle": "Let's Talk",
+    "sectionSubtitle": "Have an internship opening, junior dev role, or web project in mind? Pick a direct channel or leave a quick note.",
+    "marginNote": "Tea, clean TypeScript, and interesting web problems always welcome.",
+    "directHeading": "Direct Line",
+    "copyEmail": "Copy Email",
+    "emailCopied": "Email Copied",
+    "openEmailApp": "Email Directly",
+    "topicsHeading": "Pick a Topic",
+    "topics": [
+      "Internship / Junior Role",
+      "Project Collaboration",
+      "Quick Question"
+    ],
+    "formHeading": "Leave a Quick Note",
+    "formHint": "Select a topic on the left or write your own subject.",
+    "form": {
+      "nameLabel": "Your Name",
+      "namePlaceholder": "Alex Rivera",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "alex@company.com",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Internship / Web Dev Role",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell me about your team, role, or idea...",
+      "submitButton": "Send Note",
+      "errors": {
+        "nameRequired": "Please enter your name (at least 2 characters).",
+        "emailInvalid": "Please enter a valid email address.",
+        "messageTooShort": "Please write at least 12 characters in your message."
+      },
+      "successToast": "Note ready and queued! Thanks for reaching out — I will reply shortly."
+    },
+    "socialHeading": "Elsewhere on the Web",
+    "socialLabels": {
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "email": "Direct Email"
+    }
+  },
+  "footer": {
+    "craftedNote": "Hand-drawn Sketchbook Portfolio",
+    "backToTop": "Back to top"
+  },
+  "marginalia": {
+    "thoughts": {
+      "hero": [
+        "ts + canvas + svg",
+        "sketch -> ship on vercel",
+        "TrackerZero-Dev notes"
+      ],
+      "projects": [
+        "live svg hit counters",
+        "cpm & rppm math checked",
+        "60fps arcade loop",
+        "seeded paths, zero jitter"
+      ],
+      "toolbox": [
+        "strict ts saves hours",
+        "canvas + svg > bloat",
+        "lean deps, fast builds"
+      ],
+      "journey": [
+        "bs it · class of 2027",
+        "ship small tools often",
+        "learn by building games"
+      ],
+      "contact": [
+        "always down to build!",
+        "TrackerZero-Dev",
+        "chai & clean commits"
+      ]
+    }
+  }
+}

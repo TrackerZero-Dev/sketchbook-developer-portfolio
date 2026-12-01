@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  --bg-paper: #faf6ee;
+  --bg-card: #fffdf8;
+  --surface-muted: #f1eadc;
+  --ink-primary: #1e1d1b;
+  --ink-secondary: #58544c;
+  --accent-marker: #e05a47;
+  --accent-secondary: #f2c94c;
+  --ink-on-accent: #fffdf8;
+  --border-ink: #2c2a26;
+  --tape-bg: rgba(242, 201, 76, 0.42);
+  --pattern-color: rgba(30, 29, 27, 0.08);
+  --pattern-type: "ruled";
+  --font-sketch: "Caveat", "Noto Sans Arabic", cursive, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-paper);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-paper);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  ::selection {
+    background-color: var(--accent-secondary);
+    color: var(--ink-primary);
+  }
+}
+
+/* View Transition rules for ink-spread theme switching */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 2;
+  will-change: clip-path;
+}
+
+.font-sketch {
+  font-family: var(--font-sketch);
+}
+
+.font-sans-body {
+  font-family: var(--font-sans);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Paper pattern layers driven by data-pattern attribute from ThemeContext */
+.paper-pattern-canvas {
+  background-color: var(--bg-paper);
+  background-image: none;
+}
+
+[data-pattern="ruled"] .paper-pattern-canvas {
+  background-image:
+    linear-gradient(to bottom, transparent 31px, var(--pattern-color) 32px),
+    linear-gradient(to right, transparent 63px, rgba(224, 90, 71, 0.14) 64px, transparent 65px);
+  background-size: 100% 32px, 100% 100%;
+}
+
+[data-pattern="grid"] .paper-pattern-canvas {
+  background-image:
+    linear-gradient(to right, var(--pattern-color) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--pattern-color) 1px, transparent 1px),
+    linear-gradient(to right, var(--pattern-color) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--pattern-color) 1px, transparent 1px);
+  background-size: 24px 24px, 24px 24px, 120px 120px, 120px 120px;
+}
+
+[data-pattern="chalk"] .paper-pattern-canvas {
+  background-image:
+    radial-gradient(circle at 20% 20%, var(--pattern-color) 0%, transparent 45%),
+    radial-gradient(circle at 80% 65%, var(--pattern-color) 0%, transparent 50%);
+}
+
+[data-pattern="dotgrid"] .paper-pattern-canvas {
+  background-image: radial-gradient(var(--pattern-color) 1.35px, transparent 1.35px);
+  background-size: 22px 22px;
+}
+
+
+/* Custom ink cursor hiding default cursor only when active on desktop fine pointers */
+@media (hover: hover) and (pointer: fine) {
+  .has-custom-cursor,
+  .has-custom-cursor * {
+    cursor: none !important;
+  }
+}
